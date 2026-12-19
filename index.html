@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LUNA AI — Your AI Assistant</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="logo">☾</div>
+        <span>LUNA <b>AI</b></span>
+      </div>
+
+      <button class="new-chat" id="newChat">＋ New chat</button>
+
+      <p class="side-label">YOUR SPACE</p>
+      <div class="side-link active">✦ <span>AI Assistant</span></div>
+      <div class="side-link">◷ <span>Recent chats</span></div>
+      <div class="side-link">♡ <span>Favorites</span></div>
+
+      <div class="sidebar-bottom">
+        <div class="profile">
+          <div class="avatar">L</div>
+          <div>
+            <strong>LUNA User</strong>
+            <small>Free account</small>
+          </div>
+          <span class="settings">⚙</span>
+        </div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div class="mobile-brand">☾ LUNA AI</div>
+        <span class="model">✦ LUNA Assistant <span>● Online</span></span>
+        <button class="theme-btn" id="themeBtn">☼</button>
+      </header>
+
+      <section class="chat-area" id="chatArea">
+        <div class="welcome" id="welcome">
+          <div class="moon-icon">☾</div>
+          <p class="eyebrow">YOUR PERSONAL AI ASSISTANT</p>
+          <h1>Hey there, <span>Dreamer.</span></h1>
+          <p class="welcome-text">
+            I'm Luna. Ask me anything, explore ideas<br>
+            and let's create something amazing.
+          </p>
+
+          <div class="suggestions">
+            <button class="suggestion" data-prompt="Give me creative project ideas">✧ Creative ideas</button>
+            <button class="suggestion" data-prompt="Help me learn English">🌐 Learn English</button>
+            <button class="suggestion" data-prompt="Explain JavaScript simply">⌘ Coding help</button>
+            <button class="suggestion" data-prompt="Tell me something interesting">☄ Something interesting</button>
+          </div>
+        </div>
+
+        <div class="messages" id="messages"></div>
+      </section>
+
+      <footer class="composer-area">
+        <form class="composer" id="chatForm">
+          <textarea id="userInput" placeholder="Message Luna..." rows="1"></textarea>
+          <div class="composer-bottom">
+            <span>✦ Luna can make mistakes. Check important information.</span>
+            <button type="submit" id="sendBtn">↑</button>
+          </div>
+        </form>
+        <p class="copyright">Made with ☾ by LUNA AI</p>
+      </footer>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
